@@ -15,9 +15,9 @@ func main() {
 
 	u1 := User{
 		ID:    1,
-		Name:  "Sangam",
-		Email: "sangam@gmail.com",
-		Age:   100,
+		Name:  "sorv",
+		Email: "sorv@gmail.com",
+		Age:   22,
 	}
 
 	fmt.Println(u1, u1.ID, u1.Email)
@@ -35,3 +35,4 @@ func main() {
 	fmt.Println("partial user", u2)
 
 }
+// go run ./025_structs

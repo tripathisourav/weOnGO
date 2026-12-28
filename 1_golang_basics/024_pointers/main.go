@@ -15,8 +15,9 @@ func main() {
 	fmt.Println("after:", score)
 }
 
-func addScore(score *int) {
+func addScore(score *int) {  // no return type because we are modifying the value at the address of score
 
 	*score = *score + 5
 
 }
+// go run ./024_pointers

@@ -9,10 +9,10 @@ func main() {
 
 	// defer resp.body.Close()
 
-	// fmt.Println("Case 1: success")
-	// if err := doWork(true); err != nil {
-	// 	fmt.Println("error:", err)
-	// }
+	fmt.Println("Case 1: success")
+	if err := doWork(true); err != nil {
+		fmt.Println("error:", err)
+	}
 
 	fmt.Println("Case 1: fail early")
 	if err := doWork(false); err != nil {
@@ -33,7 +33,7 @@ func doWork(success bool) error {
 	// - success return
 	// errors return - early
 
-	defer fmt.Println("cleanup: resource released")
+	defer fmt.Println("cleanup: resource released")  // defer always runs at the end of the function, regardless of how the function exits (whether it returns normally or due to an error). This ensures that resources are properly released and any necessary cleanup is performed.
 
 	if !success {
 		return errors.New("something went wrong. i am returning early")
@@ -44,3 +44,5 @@ func doWork(success bool) error {
 
 	return nil
 }
+
+// go run ./023_defer_basics

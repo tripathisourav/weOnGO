@@ -2,11 +2,11 @@ package main
 
 import "fmt"
 
-func divide(a int, b int) (john int, sangam int) {
-	john = a / b
-	sangam = a + b
+func divide(a int, b int) (bob int, sorv int) {
+	bob = a / b
+	sorv = a + b
 
-	return
+	return // named return values are returned automatically
 }
 
 func main() {
@@ -15,3 +15,5 @@ func main() {
 	fmt.Println(q, r)
 
 }
+
+// go run ./020_named_return_values

@@ -13,6 +13,11 @@ func SumAndProduct(a int, b int) (int, int) {
 	return sum, product
 }
 
+func addS(s1 string, s2 string) (string, string, string, string) {
+	return s1 + s2, s1 + " " + s2,  s2 + s1 , s2 + " " + s1
+}
+	
+
 func main() {
 
 	sum1 := add(10, 20)
@@ -25,5 +30,8 @@ func main() {
 
 	onlySum, _ := SumAndProduct(10, 2)
 	fmt.Println(onlySum)
+
+	onlyFirst, _, _, _ := addS("sorv", "tripathi")
+	fmt.Println(onlyFirst)
 
 }

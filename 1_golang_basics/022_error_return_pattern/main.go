@@ -40,7 +40,7 @@ func parseLevel(s string) (int, error) {
 	// non nil -> failure
 
 	// pattern
-	n, err := strconv.Atoi(s)
+	n, err := strconv.Atoi(s) // string to int
 	if err != nil {
 		return 0, fmt.Errorf("level must be a number")
 	}
